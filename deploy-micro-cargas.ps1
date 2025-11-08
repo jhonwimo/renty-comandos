@@ -2,11 +2,12 @@
 # Configuración
 # ===============================
 $namespace = "wshome"
-$imageName = "notificaciones-java"
-$imageTag = "v1.0"
-$dockerContext = "D:\wshome\backend-java\target"
+$imageName = "carga-energia-java"
+$imageTag = "v2.0"
+$dockerContext = "D:\renty\renty-carga-saldo\target"
+$repoNotificaciones= "D:\renty\renty-carga-saldo"
 $replicas = 1
-$deploymentKeyword = "notificaciones-java"
+$deploymentKeyword = "carga-energia-java"
 
 # ===============================
 # Función para detectar deployment
@@ -47,7 +48,7 @@ Start-Sleep -Seconds 5
 # ===============================
 Write-Host "Actualizando repositorio con git pull..."
 try {
-    Push-Location "D:\wshome\backend-java"
+    Push-Location $repoNotificaciones
     git pull
     Pop-Location
 } catch {
@@ -60,7 +61,7 @@ try {
 # ===============================
 Write-Host "Compilando el proyecto con Maven..."
 try {
-    Push-Location "D:\wshome\backend-java"
+    Push-Location $repoNotificaciones
     mvn clean install
     Pop-Location
 } catch {
