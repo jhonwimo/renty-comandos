@@ -1,0 +1,1 @@
+SCHTASKS /CREATE /SC DAILY /TN "StopMicrosYApagar" /TR "D:\wshome\stop_and_shutdown.bat" /ST 23:50 /F

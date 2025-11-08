@@ -1,0 +1,9 @@
+lebangtr servfidor
+waitress-serve --listen=0.0.0.0:8585 serverMovil:app
+
+parar un servico en qubernetes
+prueba
+kubectl scale deployment notificaciones-java -n wshome --replicas=1
+
+
+
