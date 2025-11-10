@@ -1,5 +1,5 @@
 # ===============================
-# Configuración
+# Configuración 
 # ===============================
 $namespace = "wshome"
 $imageName = "carga-energia-java"
