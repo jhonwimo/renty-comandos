@@ -99,3 +99,4 @@ Write-Host "Esperando a que los pods del deployment '$deploymentName' estén lis
 kubectl rollout status deployment/$deploymentName -n $namespace
 
 Write-Host "✅ Actualización completa de '$deploymentName'."
+exit 0

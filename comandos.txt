@@ -4,6 +4,15 @@ waitress-serve --listen=0.0.0.0:8585 serverMovil:app
 parar un servico en qubernetes
 prueba
 kubectl scale deployment notificaciones-java -n wshome --replicas=1
+kubectl scale deployment homeassistant -n wshome --replicas=1
+
+
+start "" "C:\Program Files (x86)\cloudflared\cloudflared.exe" tunnel run wshomews
 
 
 
+
+/parar un micro
+
+stopMicroUnitario.bat carga-energia-java
+stopMicroUnitario.bat notificaciones-java
